@@ -2,3 +2,6 @@
 
 *.xlsx
 
+# claude code
+.claude/
+CLAUDE.md
